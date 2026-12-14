@@ -44,7 +44,7 @@ const App = () => {
 
     const phoneNumber = import.meta.env.VITE_PHONE_NUMBER;
     const message = `Luxy Transportation ride request:
-\nProvided Name: ${name}
+\nName: ${name}
   
 \nPickup: ${pickup}
 Destination: ${destination}
